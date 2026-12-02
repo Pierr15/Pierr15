@@ -1,8 +1,3 @@
-<!-- ============================================================
-  GANTI "USERNAME" dengan username GitHub kamu (cari & ganti semua).
-  Ganti juga link kontak di bagian paling bawah.
-============================================================= -->
-
 <div align="center">
 
 <picture>
@@ -43,6 +38,10 @@
 <img src="./assets/divider.svg" width="100%" alt="">
 
 ## Github Stats
+
+<p align="center">
+  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=auto" alt="Profile views" />
+</p>
 
 <p align="center">
   <picture>
