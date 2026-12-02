@@ -40,17 +40,17 @@
 ## Github Stats
 
 <p align="center">
-  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=auto" alt="Profile views" />
+  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=auto&num=67" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Pierr15&show_icons=true&hide_border=true&border_radius=12&bg_color=1e1e2e&title_color=89b4fa&text_color=cdd6f4&icon_color=cba6f7&ring_color=89b4fa&count_private=true&include_all_commits=true">
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Pierr15&show_icons=true&hide_border=true&border_radius=12&bg_color=eff1f5&title_color=1e66f5&text_color=4c4f69&icon_color=8839ef&ring_color=1e66f5&count_private=true&include_all_commits=true">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg">
+    <img alt="GitHub stats" src="./profile-summary-card-output/default/3-stats.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pierr15&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=1e1e2e&title_color=89b4fa&text_color=cdd6f4">
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pierr15&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=eff1f5&title_color=1e66f5&text_color=4c4f69">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg">
+    <img alt="Top languages" src="./profile-summary-card-output/default/2-most-commit-language.svg">
   </picture>
 </p>
 
