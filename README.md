@@ -14,6 +14,12 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
+<p align="center">
+  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=0&num=67" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
 ## 👾About me
 
 - 🛠️ **Full-stack developer** yang suka membangun produk bareng AI sebagai co-pilot
@@ -38,10 +44,6 @@
 <img src="./assets/divider.svg" width="100%" alt="">
 
 ## Github Stats
-
-<p align="center">
-  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=0&num=67" />
-</p>
 
 <p align="center">
   <picture>
