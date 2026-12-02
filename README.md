@@ -40,7 +40,7 @@
 ## Github Stats
 
 <p align="center">
-  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=auto&num=67" />
+  <img src="https://count.getloli.com/@Pierr15-github?theme=rule34&padding=3&offset=0&align=top&scale=1.0&pixelated=0&darkmode=0&num=67" />
 </p>
 
 <p align="center">
